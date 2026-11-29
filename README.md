@@ -99,6 +99,10 @@ A curated list of awesome productivity tools and products to help you stay organ
 2. **[Google Drive](https://drive.google.com)** - File storage and synchronization service.
 3. **[Box](https://www.box.com)** - Cloud content management and file sharing service for businesses.
 
+## Business & Finance
+
+1. **[Freelancer Ledger](https://naicongh.gumroad.com/l/freelancer-ledger)** - No-macro Excel workbook for freelancers to manage clients, projects, invoices, payments, balances and overdue invoices.
+
 ## Miscellaneous
 
 1. **[IFTTT](https://ifttt.com)** - Automation for connecting apps and services.
