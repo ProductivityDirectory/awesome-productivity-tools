@@ -43,7 +43,8 @@ A curated list of awesome productivity tools and products to help you stay organ
 
 1. **[Toggl](https://toggl.com)** - [review](https://productivity.directory/toggl) - [tutorial](https://blog.productivity.directory/how-to-use-toggl-track-a-beginners-guide-2bd299986bcb) - Easy time tracking for any project.
 2. **[RescueTime](https://www.rescuetime.com)** - [review](https://productivity.directory/rescuetime) - Automatic time-tracking software.
-3. **[Clockify](https://clockify.me)** -[review](https://productivity.directory/clockify) - Free time tracker and timesheet app for teams.
+3. **[Clockify](https://clockify.me)** -[review](https://productivity.directory/clockify) - Free time tracker and timesheet app forteams.
+4. **[TimesheetTab](https://timesheettab.com)** - Calculate weekly and biweekly hours with lunch deductions and overtime rules. Export your timesheet to CSV or Excel, free.
 
 ## Pomodoro Timer Apps 
 
