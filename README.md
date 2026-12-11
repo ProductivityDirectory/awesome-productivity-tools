@@ -102,8 +102,9 @@ A curated list of awesome productivity tools and products to help you stay organ
 ## Miscellaneous
 
 1. **[IFTTT](https://ifttt.com)** - Automation for connecting apps and services.
-2. **[Zapier](https://zapier.com)** - Automation for busy people.
-3. **[Trello Power-Ups](https://trello.com/power-ups)** - Enhancements for Trello.
+2. [Visabildio](https://visabildio.de) - AI-powered biometric passport, national ID, and visa photo editor & free compliance checker (50+ countries, 300 DPI, GDPR-compliant).
+3. **[Zapier](https://zapier.com)** - Automation for busy people.
+4. **[Trello Power-Ups](https://trello.com/power-ups)** - Enhancements for Trello.
 
 ## AI Tools
 
