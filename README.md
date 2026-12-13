@@ -81,6 +81,9 @@ A curated list of awesome productivity tools and products to help you stay organ
 2. **[Calendly](https://calendly.com)** - [review](https://productivity.directory/calendly) - Automated scheduling software.
 3. **[Fantastical](https://flexibits.com/fantastical)** - [review](https://productivity.directory/fantastical) - Calendar app with natural language event creation.
 
+### Text Expansion
+1. **[Slashtype](https://slashtype.co)** - Native Swift menu-bar text expander for macOS with multi-Mac cloud sync and one-click import from TextExpander, Alfred, Espanso, and Raycast.
+
 ## Mind Mapping
 
 1. **[MindMeister](https://www.mindmeister.com)** - Online mind mapping tool.
