@@ -62,6 +62,7 @@ A curated list of awesome productivity tools and products to help you stay organ
 2. **[Notion](https://www.notion.so)** - [review](https://productivity.directory/notion) - All-in-one workspace for notes, tasks, wikis, and databases.
 3. **[OneNote](https://www.onenote.com)** - Microsoft's digital note-taking app.
 4. **[Joplin](https://joplinapp.org)** - [review](https://productivity.directory/joplin) - Note-taking, to-do app.
+5. **[ReMynd](https://remyndai.com)** - Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access.
 
 ## Collaboration
 
