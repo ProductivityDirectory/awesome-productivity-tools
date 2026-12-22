@@ -76,6 +76,7 @@ A curated list of awesome productivity tools and products to help you stay organ
 3. **[Basecamp](https://basecamp.com)** - [review](https://productivity.directory/basecamp) - Real-time communication tool for teams.
 
 ## Calendar and Scheduling
+- [PostEverywhere](https://posteverywhere.ai) - All-in-one social media content calendar and multi-platform scheduling tool.
 
 1. **[Google Calendar](https://calendar.google.com)** - [review](https://productivity.directory/google-Calendar) - Time management and scheduling tool.
 2. **[Calendly](https://calendly.com)** - [review](https://productivity.directory/calendly) - Automated scheduling software.
