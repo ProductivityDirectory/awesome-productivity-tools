@@ -98,6 +98,7 @@ A curated list of awesome productivity tools and products to help you stay organ
 1. **[Dropbox](https://www.dropbox.com)** - Cloud file storage and sharing.
 2. **[Google Drive](https://drive.google.com)** - File storage and synchronization service.
 3. **[Box](https://www.box.com)** - Cloud content management and file sharing service for businesses.
+- [PDF Compressor: Merge & Edit](https://neocortexai.in/pdf-compressor-merge-split) - Offline-first iOS app to compress, merge, split, and edit PDF files privately on-device.
 
 ## Miscellaneous
 
