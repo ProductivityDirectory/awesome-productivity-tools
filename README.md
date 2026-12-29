@@ -104,12 +104,16 @@ A curated list of awesome productivity tools and products to help you stay organ
 1. **[IFTTT](https://ifttt.com)** - Automation for connecting apps and services.
 2. **[Zapier](https://zapier.com)** - Automation for busy people.
 3. **[Trello Power-Ups](https://trello.com/power-ups)** - Enhancements for Trello.
+4. **[SkillXM 练学宝](https://skillxm.cn)** - Primary-school math, mental-arithmetic and calligraphy practice tools and printable worksheets (freemium).
+5. **[号码通查](https://zangxixitech.cn)** - Free lookup of phone-number labels (e.g. spam/sales tags) in China; label removal is a paid service via a partner link.
+6. **[号通查](https://524900.xyz)** - Pre-check tool for phone two-factor and legal-representative number verification materials: format checks and submission guidance only, no consistency verdict.
 
 ## AI Tools
 
 *A much more compelete list of **[AI Tools for Productivity](https://productivity.directory/category/ai)***
 
 - **[Motion App](https://usemotion.com)** - [reviews](https://productivity.directory/motion) - [blog post](https://blog.productivity.directory/motion-app-review-a-deep-dive-into-the-ai-powered-productivity-app-78081e8107f7) - Automation for connecting apps and services.
+- **[VidTidy 净影](https://vidtidy.cn)** - Online AI toolkit for cleaning up your own videos/images: remove burned-in subtitles/watermarks/logos, HD restore, transcript extraction, AI authenticity-trace checks, old-photo restoration, ID-photo background swap (13 tools, freemium, 50 free credits on signup).
 
 
 ---
