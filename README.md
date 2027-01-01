@@ -38,6 +38,7 @@ A curated list of awesome productivity tools and products to help you stay organ
 - [Wrike](https://productivity.directory/wrike)
 - [ClickUp](https://productivity.directory/clickup)
 - [Microsoft Project](https://productivity.directory/microsoft-project)
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Time Tracking
 
